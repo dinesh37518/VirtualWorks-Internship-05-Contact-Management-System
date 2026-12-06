@@ -3,3 +3,8 @@
 *.out
 *.o
 *.obj
+
+# Local IDE / language-server configuration (machine-specific paths)
+.vscode/
+.clangd
+compile_commands.json

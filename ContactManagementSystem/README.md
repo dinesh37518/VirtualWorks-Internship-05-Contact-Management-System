@@ -51,6 +51,7 @@ On Windows (PowerShell):
 ```
 
 > **Note for Code::Blocks MinGW on Windows**: If `g++` is not in your system `PATH`, add `C:\Program Files\CodeBlocks\MinGW\bin` to `PATH` before compiling:
+>
 > ```powershell
 > $env:PATH = "C:\Program Files\CodeBlocks\MinGW\bin;" + $env:PATH
 > g++ -std=c++17 -Wall -Wextra -pedantic -static main.cpp -o contact_manager.exe
@@ -59,6 +60,7 @@ On Windows (PowerShell):
 ## Program Design & Architecture
 
 ### Data Structure
+
 ```cpp
 struct Contact {
     int id;
@@ -70,6 +72,7 @@ struct Contact {
 ```
 
 ### Key Functions
+
 - `initializeDataFile()` — Checks whether `contacts.txt` exists; creates an empty file safely if missing.
 - `loadContacts()` — Reads `contacts.txt` using `ifstream`, parses pipe-delimited fields with `stringstream`, skips blank/malformed lines and duplicate IDs, and populates `vector<Contact>`.
 - `appendContact()` — Checks for a trailing newline using `fstream` and appends a single new contact using `ofstream` with `ios::app`, preserving all existing records.
