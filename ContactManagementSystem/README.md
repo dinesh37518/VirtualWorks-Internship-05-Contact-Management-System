@@ -181,6 +181,7 @@ flowchart TD
 ```text
 VirtualWorks-Internship-05-Contact-Management-System/
 ├── .gitignore
+├── README.md
 └── ContactManagementSystem/
     ├── main.cpp       # Complete modular C++ source code
     ├── contacts.txt   # Persistent pipe-delimited contact storage file
